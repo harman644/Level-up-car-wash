@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --color-obsidian: #050505;
+  --color-charcoal: #151515;
+  --color-gold: #D6A928;
+  --color-gold-light: #E8C14D;
+  --color-silver: #C8C8C8;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #050505;
+    color: #ffffff;
+    scroll-behavior: smooth;
+    letter-spacing: 0.01em;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-variant-numeric: lining-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.gold-hairline {
+  border: 1px solid rgba(214, 169, 40, 0.22);
+}
+
+.gold-glow-subtle {
+  box-shadow: 0 0 40px -12px rgba(214, 169, 40, 0.25);
+}
+
+.studio-grid-bg {
+  background-image: radial-gradient(rgba(214, 169, 40, 0.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+}

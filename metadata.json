@@ -1,0 +1,6 @@
+{
+  "name": "LEVELUP CAR WASH",
+  "description": "Premium Car Wash, Professional Steam Cleaning, and Exceptional Car Detailing in Fatehgarh Churian, Punjab. Cleaner. Shinier. Next Level.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
